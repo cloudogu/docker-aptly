@@ -1,4 +1,4 @@
-FROM alpine:3.14.0
+FROM alpine:3.24.4
 
 LABEL NAME="docker-aptly" \
     maintainer="hello@cloudogu.com"
