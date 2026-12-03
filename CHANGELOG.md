@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0-4] - 2026-12-03
+### Changed
+- Update base image to alpine 3.24.4 (#9)
+  - The CA bundle no longer contains the distrusted roots "emSign ECC Root CA - G3" and "AAA Certificate Services"
+
 ## [1.4.0-3] - 2025-01-21
 ### Changed
 - Changed nothing. Just a re-release to update all packages in the image
